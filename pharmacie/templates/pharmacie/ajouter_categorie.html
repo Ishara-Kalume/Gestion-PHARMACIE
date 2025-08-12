@@ -1,0 +1,14 @@
+{% extends 'pharmacie/base.html' %}
+
+{% block content %}
+<h2>Ajouter une catégorie</h2>
+
+<form method="post">
+    {% csrf_token %}
+    <div class="form-group">
+        <label for="id_nom">Nom de la catégorie :</label>
+        {{ form.nom }}
+    </div>
+    <button type="submit">Enregistrer</button>
+</form>
+{% endblock %}

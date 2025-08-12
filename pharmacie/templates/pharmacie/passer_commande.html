@@ -1,0 +1,22 @@
+{% extends 'pharmacie/base.html' %}
+
+{% block content %}
+<h2>Passer une commande</h2>
+
+<form method="post">
+    {% csrf_token %}
+    <div class="form-group">
+        <label for="id_medicament">Médicament :</label>
+        {{ form.medicament }}
+    </div>
+    <div class="form-group">
+        <label for="id_fournisseur">Fournisseur :</label>
+        {{ form.fournisseur }}
+    </div>
+    <div class="form-group">
+        <label for="id_quantite">Quantité :</label>
+        {{ form.quantite }}
+    </div>
+    <button type="submit">Commander</button>
+</form>
+{% endblock %}

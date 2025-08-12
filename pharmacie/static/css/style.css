@@ -1,0 +1,368 @@
+/* 🔷 BASE */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6f8;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.auth-buttons a {
+    margin-left: 1rem;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* 🔷 LAYOUT PRINCIPAL */
+.main-container {
+    display: flex;
+    height: calc(100vh - 80px); /* hauteur totale moins la navbar */
+}
+
+.sidebar {
+    width: 220px;
+    background-color: #34495e;
+    color: white;
+    padding: 1rem;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    padding: 12px 20px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    background-color: #2c3e50;
+    text-decoration: none;
+}
+
+.sidebar i {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.sidebar a {
+    color: white !important;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+/* Lien spécifique */
+.sidebar a[href*="ajouter_categorie"] {
+    background-color: #1abc9c;
+    border-radius: 4px;
+    font-weight: bold;
+    padding: 12px 20px;
+}
+
+.sidebar a[href*="ajouter_categorie"]:hover {
+    background-color: #16a085;
+}
+
+/* 🔷 CONTENU PRINCIPAL */
+.content {
+    flex: 1;
+    padding: 2rem;
+    background-color: white;
+    overflow-y: auto;
+}
+
+/* 🔷 FOOTER */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* 🔷 FORMULAIRES */
+form {
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 8px;
+    max-width: 500px;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* 🔷 BOUTONS */
+button,
+input[type="submit"],
+.btn {
+    background-color: #1abc9c;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.btn:hover {
+    background-color: #16a085;
+}
+
+.btn-secondary {
+    background-color: #7f8c8d;
+}
+
+.btn-secondary:hover {
+    background-color: #95a5a6;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+}
+
+.btn-danger:hover {
+    background-color: #c0392b;
+}
+
+.btn-edit {
+    background-color: #3498db;
+}
+
+.btn-edit:hover {
+    background-color: #2980b9;
+}
+
+/* 🔷 HOME PAGE */
+.home-wrapper {
+    padding: 40px;
+    text-align: center;
+    background-color: #f9fbfc;
+}
+
+.home-title {
+    font-size: 2.2em;
+    color: #1e3a5f;
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.highlight {
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.home-subtitle {
+    font-size: 1.2em;
+    color: #555;
+    margin-bottom: 30px;
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-home {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1em;
+    transition: background 0.3s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.btn-home:hover {
+    background-color: #2c4d75;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.styled-table th, .styled-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.styled-table thead {
+    background-color: #1abc9c;
+    color: white;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #f2f2f2;
+}
+
+.cover-section {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.cover-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+
+.cover-overlay h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.cover-overlay p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.home-background {
+    background-image: url('/static/images/pharmacie_background.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.overlay-content {
+    background-color: rgba(0, 0, 0, 0.5); /* assombrit pour lisibilité */
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    max-width: 700px;
+}
+
+.home-title {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.home-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.btn-home {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background-color: #28a745;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-home:hover {
+    background-color: #218838;
+}
+
+.overlay-content {
+    background-color: rgba(0, 0, 0, 0.5); /* assombrit pour lisibilité */
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    color: #f8f9fa;
+    max-width: 700px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.home-title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.highlight {
+    color: #28a745;
+    font-weight: 800;
+}
+
+.home-subtitle {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #e0e0e0;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+}
+
+
+
+

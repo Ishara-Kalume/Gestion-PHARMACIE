@@ -1,0 +1,60 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>KALUMEPHAR</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 🔷 Barre de navigation -->
+    <nav class="navbar">
+        <div class="logo">KALUMEPHAR</div>
+        <div class="auth-buttons">
+            <a href="#"><i class="fas fa-sign-in-alt"></i> Connexion</a>
+            <a href="#"><i class="fas fa-user-plus"></i> Inscription</a>
+        </div>
+    </nav>
+
+    <!-- 🔷 Contenu principal avec sidebar -->
+    <div class="main-container">
+        <aside class="sidebar">
+            <ul>
+                <li>
+                    <a href="{% url 'home' %}">
+                        <i class="fas fa-home"></i> Accueil
+                    </a>
+                </li>
+                <li>
+                    <a href="{% url 'ajouter_categorie' %}">
+                        <i class="fas fa-tags"></i> Catégories
+                    </a>
+                </li>
+                <li>
+                    <a href="{% url 'liste_ventes' %}">
+                        <i class="fas fa-shopping-cart"></i> Ventes
+                    </a>
+                </li>
+                <li>
+                    <a href="{% url 'liste_commandes' %}">
+                        <i class="fas fa-box-open"></i> Commandes
+                    </a>
+                </li>
+                <li><a href="{% url 'ajouter_categorie' %}"><i class="fas fa-tags"></i> Catégories</a></li> 
+            </ul>  
+        </aside>
+
+        <section class="content">
+            {% block content %}
+            <!-- Le contenu des autres pages s'affichera ici -->
+            {% endblock %}
+        </section>
+    </div>
+
+    <!-- 🔷 Footer -->
+    <footer>
+        <p>&copy; 2025 KALUMEPHAR. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{% extends 'pharmacie/base.html' %}
+
+{% block content %}
+<div class="home-background">
+    <div class="overlay-content">
+        <h1 class="home-title"><i class="fas fa-clinic-medical"></i> Bienvenue sur <span class="highlight">KALUMEPHAR</span></h1>
+        <p class="home-subtitle">Gérez vos médicaments, ventes et commandes avec efficacité et clarté.</p>
+
+        <div class="action-buttons">
+            <a href="{% url 'ajouter_medicament' %}" class="btn-home"><i class="fas fa-plus-circle"></i> Ajouter un médicament</a>
+            <a href="{% url 'enregistrer_vente' %}" class="btn-home"><i class="fas fa-cash-register"></i> Enregistrer une vente</a>
+            <a href="{% url 'passer_commande' %}" class="btn-home"><i class="fas fa-box"></i> Passer une commande</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

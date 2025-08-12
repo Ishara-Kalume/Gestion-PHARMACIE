@@ -1,0 +1,35 @@
+{% extends 'pharmacie/base.html' %}
+
+{% block content %}
+<h2 class="section-title">Commandes fournisseurs</h2>
+<table class="styled-table">
+    <thead>
+        <tr>
+            <th>Médicament</th>
+            <th>Fournisseur</th>
+            <th>Quantité</th>
+            <th>Date</th>
+            <th>Réceptionnée</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for commande in commandes %}
+        <tr>
+            <td>{{ commande.medicament.nom }}</td>
+            <td>{{ commande.fournisseur.nom }}</td>
+            <td>{{ commande.quantite }}</td>
+            <td>{{ commande.date_commande|date:"d/m/Y" }}</td>
+            <td>
+                {% if commande.receptionnee %}
+                    ✅
+                {% else %}
+                    ⏳
+                {% endif %}
+            </td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="5">Aucune commande enregistrée.</td></tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
